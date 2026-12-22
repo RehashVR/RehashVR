@@ -1,16 +1,69 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**RehashVR/RehashVR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Rehash V R (`RehashVR`)
 
-Here are some ideas to get you started:
+**Aerospace Engineering Student · Propulsion, CFD & Space-Systems Software**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Location](https://img.shields.io/badge/Chennai%2C%20India-0f172a?style=flat-square&logo=googlemaps&logoColor=38bdf8)](https://github.com/RehashVR)
+[![Institution](https://img.shields.io/badge/KCG%20College%20of%20Technology-1e293b?style=flat-square)](https://github.com/RehashVR)
+[![Email](https://img.shields.io/badge/rehashvr3506%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8)](mailto:rehashvr3506@gmail.com)
+[![GitHub Pro](https://img.shields.io/badge/GitHub-PRO-1d4ed8?style=flat-square&logo=github&logoColor=white)](https://github.com/RehashVR)
+
+</div>
+
+---
+
+### About Me
+
+Third-year **Aerospace Engineering** student specializing in **CAD modeling, CFD analysis, and deterministic Python tooling** for space and propulsion missions. I build reproducible, CI-tested engineering packages and connect validated physics solvers to AI workflows via the Model Context Protocol (MCP).
+
+- **Current Research:** CAD design and CFD analysis for **Nitrogen-Breathing Electric Propulsion (NBEP)** using carbon nanotube atmospheric screening.
+- **Startup & Builder Brand:** Building **OreebitZ** — focused on electric-propulsion spacecraft concepts, engineering automation, and open-source aerospace tools.
+- **Engineering Philosophy:** Physics-first screening models, strict Pydantic v2 schemas, automated `pytest` + `ruff` CI, and transparent assumptions.
+
+---
+
+### Featured Aerospace Repositories
+
+| Repository | Domain | Highlights |
+| :--- | :--- | :--- |
+| **[AeroMCP](https://github.com/RehashVR/AeroMCP)** | Aerospace · AI/MCP | Computation framework exposing validated aerospace engineering tools via MCP. |
+| **[AeroForge](https://github.com/RehashVR/AeroForge)** | Aerodynamics · CFD | 2D airfoil geometry, Gmsh meshing, SU2 / ANSYS Fluent workflows, and optimization. |
+| **[PropulsionTwin](https://github.com/RehashVR/PropulsionTwin)** | Propulsion · ML | Thermodynamic cycle simulation, transient dynamics, and surrogate modeling. |
+| **[orbitops](https://github.com/RehashVR/orbitops)** | Astrodynamics | Orbit propagation, mission analysis, maneuver design, and orbit determination CLI/MCP. |
+| **[regolith-ejecta-sim](https://github.com/RehashVR/regolith-ejecta-sim)** | Lunar PSI · v0.1.0 | Roberts-style plume impingement, vacuum ballistics, and safe standoff hazard screening. |
+| **[dark-sky-sat-lint](https://github.com/RehashVR/dark-sky-sat-lint)** | Dark-Sky · v0.1.0 | IAU CPS / SATCON1 satellite brightness linter with diffuse & specular glint rules. |
+| **[ResoTap](https://github.com/RehashVR/ResoTap)** | Structures · NDT | Browser-based coin-tap acoustic inspection tool with TypeScript DSP and FFT analysis. |
+
+---
+
+### Engineering Stack & Tools
+
+**CAD, Meshing & CFD**
+
+![ANSYS Fluent](https://img.shields.io/badge/ANSYS%20Fluent-0f172a?style=flat-square)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-0f172a?style=flat-square)
+![CATIA](https://img.shields.io/badge/CATIA-0f172a?style=flat-square)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-0f172a?style=flat-square)
+![CadQuery](https://img.shields.io/badge/CadQuery-0f172a?style=flat-square)
+![Gmsh](https://img.shields.io/badge/Gmsh-1e293b?style=flat-square)
+![SU2](https://img.shields.io/badge/SU2-1e293b?style=flat-square)
+![SimScale](https://img.shields.io/badge/SimScale-1e293b?style=flat-square)
+
+**Languages, Scientific Computing & Automation**
+
+![Python](https://img.shields.io/badge/Python%203.11+-0f172a?style=flat-square&logo=python&logoColor=38bdf8)
+![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=flat-square&logo=numpy&logoColor=38bdf8)
+![Pydantic](https://img.shields.io/badge/Pydantic%20v2-0f172a?style=flat-square&logo=pydantic&logoColor=38bdf8)
+![pytest](https://img.shields.io/badge/pytest-0f172a?style=flat-square&logo=pytest&logoColor=38bdf8)
+![Ruff](https://img.shields.io/badge/Ruff-0f172a?style=flat-square&logo=ruff&logoColor=38bdf8)
+![uv](https://img.shields.io/badge/uv-1e293b?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=38bdf8)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1e293b?style=flat-square&logo=githubactions&logoColor=38bdf8)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-1d4ed8?style=flat-square)
+
+---
+
+### Connect
+
+Feel free to reach out for aerospace research collaborations, internships, or open-source engineering tools: **[rehashvr3506@gmail.com](mailto:rehashvr3506@gmail.com)**
