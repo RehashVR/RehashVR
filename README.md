@@ -34,6 +34,8 @@ Third-year **Aerospace Engineering** student specializing in **CAD modeling, CFD
 | **[regolith-ejecta-sim](https://github.com/RehashVR/regolith-ejecta-sim)** | Lunar PSI · v0.1.0 | Roberts-style plume impingement, vacuum ballistics, and safe standoff hazard screening. |
 | **[dark-sky-sat-lint](https://github.com/RehashVR/dark-sky-sat-lint)** | Dark-Sky · v0.1.0 | IAU CPS / SATCON1 satellite brightness linter with diffuse & specular glint rules. |
 | **[ResoTap](https://github.com/RehashVR/ResoTap)** | Structures · NDT | Browser-based coin-tap acoustic inspection tool with TypeScript DSP and FFT analysis. |
+| **[asteroid-anchor-sim](https://github.com/RehashVR/asteroid-anchor-sim)** | Small-Body · v0.1.0 | Poncelet penetration, pull-out retention, and spacecraft recoil/bounce screening. |
+| **[reentry-blackout-sim](https://github.com/RehashVR/reentry-blackout-sim)** | Hypersonics · v0.1.0 | RK4 entry trajectories, Sutton-Graves heating, Saha plasma sheath, and RF blackout windows. |
 
 ---
 
