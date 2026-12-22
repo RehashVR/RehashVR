@@ -6,7 +6,7 @@
 
 [![Location](https://img.shields.io/badge/Chennai%2C%20India-0f172a?style=flat-square&logo=googlemaps&logoColor=38bdf8)](https://github.com/RehashVR)
 [![Institution](https://img.shields.io/badge/KCG%20College%20of%20Technology-1e293b?style=flat-square)](https://github.com/RehashVR)
-[![Email](https://img.shields.io/badge/rehashvr3506%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8)](mailto:rehashvr3506@gmail.com)
+[![Email](https://img.shields.io/badge/oreebitz%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8)](mailto:oreebitz@gmail.com)
 [![GitHub Pro](https://img.shields.io/badge/GitHub-PRO-1d4ed8?style=flat-square&logo=github&logoColor=white)](https://github.com/RehashVR)
 
 </div>
@@ -66,4 +66,4 @@ Third-year **Aerospace Engineering** student specializing in **CAD modeling, CFD
 
 ### Connect
 
-Feel free to reach out for aerospace research collaborations, internships, or open-source engineering tools: **[rehashvr3506@gmail.com](mailto:rehashvr3506@gmail.com)**
+Feel free to reach out for aerospace research collaborations, internships, or open-source engineering tools: **[oreebitz@gmail.com](mailto:oreebitz@gmail.com)**
