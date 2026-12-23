@@ -36,6 +36,7 @@ Third-year **Aerospace Engineering** student specializing in **CAD modeling, CFD
 | **[ResoTap](https://github.com/RehashVR/ResoTap)** | Structures · NDT | Browser-based coin-tap acoustic inspection tool with TypeScript DSP and FFT analysis. |
 | **[asteroid-anchor-sim](https://github.com/RehashVR/asteroid-anchor-sim)** | Small-Body · v0.1.0 | Poncelet penetration, pull-out retention, and spacecraft recoil/bounce screening. |
 | **[reentry-blackout-sim](https://github.com/RehashVR/reentry-blackout-sim)** | Hypersonics · v0.1.0 | RK4 entry trajectories, Sutton-Graves heating, Saha plasma sheath, and RF blackout windows. |
+| **[ao-erosion-lint](https://github.com/RehashVR/ao-erosion-lint)** | VLEO Materials · v0.1.0 | Drifting-Maxwellian AO fluence, pinhole-undercutting erosion, SiO2 barrier sizing, and BOM margin linting. |
 
 ---
 
