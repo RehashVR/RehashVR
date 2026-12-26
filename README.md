@@ -1,6 +1,6 @@
 <div align="center">
 
-# Rehash V R (`RehashVR`)
+# Rehash VR (`RehashVR`)
 
 **Aerospace Engineering Student · Propulsion, CFD & Space-Systems Software**
 
