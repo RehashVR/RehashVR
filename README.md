@@ -19,7 +19,6 @@
 
 Third-year **Aerospace Engineering** student specializing in **CAD modeling, CFD analysis, and deterministic Python tooling** for space and propulsion missions. I build reproducible, CI-tested engineering packages and connect validated physics solvers to AI workflows via the Model Context Protocol (MCP).
 
-- **Current Research:** CAD design and CFD analysis for **Nitrogen-Breathing Electric Propulsion (NBEP)** using carbon nanotube atmospheric screening.
 - **Startup & Builder Brand:** Building **OreebitZ** — focused on electric-propulsion spacecraft concepts, engineering automation, and open-source aerospace tools.
 - **Engineering Philosophy:** Physics-first screening models, strict Pydantic v2 schemas, automated `pytest` + `ruff` CI, and transparent assumptions.
 
