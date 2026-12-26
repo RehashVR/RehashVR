@@ -8,6 +8,8 @@
 [![Institution](https://img.shields.io/badge/KCG%20College%20of%20Technology-1e293b?style=flat-square)](https://github.com/RehashVR)
 [![Email](https://img.shields.io/badge/oreebitz%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8)](mailto:oreebitz@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rehash--vr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/rehash-vr](https://www.linkedin.com/in/rehash-vr-a62057309/))
+[![YouTube](https://img.shields.io/badge/YouTube-@OreebitZ-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@OreebitZ)
+[![Instagram](https://img.shields.io/badge/Instagram-@oreebitz-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/oreebitz)
 [![GitHub Pro](https://img.shields.io/badge/GitHub-PRO-1d4ed8?style=flat-square&logo=github&logoColor=white)](https://github.com/RehashVR)
 
 </div>
