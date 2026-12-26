@@ -39,6 +39,7 @@ Third-year **Aerospace Engineering** student specializing in **CAD modeling, CFD
 | **[ao-erosion-lint](https://github.com/RehashVR/ao-erosion-lint)** | VLEO Materials · v0.1.0 | Drifting-Maxwellian AO fluence, pinhole-undercutting erosion, SiO2 barrier sizing, and BOM margin linting. |
 | **[ep-sputter-lint](https://github.com/RehashVR/ep-sputter-lint)** | Electric Propulsion · v0.1.0 | Far-field cosine-power/CEX plume modeling, Bohdansky/Yamamura sputtering, and safe off-axis angle linting. |
 | **[eddy-detumble-sim](https://github.com/RehashVR/eddy-detumble-sim)** | Active Debris Removal · v0.1.0 | Far-field HTS/resistive dipole sizing, thin-shell magnetic tensors, 3-axis RK4 detumbling, and ADR readiness checks. |
+| **[gjitter-lint](https://github.com/RehashVR/gjitter-lint)** | Microgravity · v0.1.0 | LEO quasi-steady drag/gravity-gradient modeling, 1-DOF mount transmissibility, and tonal g-jitter compliance linting. |
 
 ---
 
